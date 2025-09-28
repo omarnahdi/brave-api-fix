@@ -1,11 +1,11 @@
 [tool.poetry]
-name = "brave-search"
+name = "brave-search-"
 version = "0.2.0"
 description = "Brave Search API wrapper"
-authors = ["Kayvane Shakerifar"]
+authors = ["Omar Nahdi"]
 readme = "README.md"
-homepage = "https://github.com/kayvane1/brave-api"
-repository = "https://github.com/kayvane1/brave-api"
+homepage = "https://github.com/omarnahdi/brave-api-fix"
+repository = "https://github.com/omarnahdi/brave-api-fix"
 keywords = ['search', 'brave', 'api']  # noqa
 packages = [
     { include = "brave", from = "src" },
@@ -18,7 +18,7 @@ generate-setup-file = false
 [tool.poetry.dependencies]
 python = "^3.8"
 requests = "^2.26.0"
-httpx = ">=0.24.0, <0.26.0"
+httpx = ">=0.24.0"
 tenacity = "^8.2.3"
 pydantic = "^2.5.2"
 pytest-asyncio = "^0.23.2"
