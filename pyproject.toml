@@ -1,6 +1,6 @@
 [tool.poetry]
-name = "brave-search-"
-version = "0.2.0"
+name = "brave-search-fixed"
+version = "0.2.1"
 description = "Brave Search API wrapper"
 authors = ["Omar Nahdi"]
 readme = "README.md"
