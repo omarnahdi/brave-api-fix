@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "brave-search-fixed"
+name = "brave-search"
 version = "0.2.1"
 description = "Brave Search API wrapper"
 authors = ["Omar Nahdi"]
